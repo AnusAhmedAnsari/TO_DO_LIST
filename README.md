@@ -23,3 +23,5 @@ This project implements a simple rule-based chatbot using Python. The chatbot co
  making logic, basic AI
 
  concepts
+ 
+Author Built with ❤️ as part of DecodeLabs Internship — Project 1
