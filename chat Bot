@@ -1,0 +1,20 @@
+while True:
+    user_input = input("You: ")
+
+    user_input = user_input.lower()
+
+    if user_input in ["bye", "exit", "quit"]:
+        print("Bot: Goodbye!")
+        break
+
+    elif user_input in ["hello", "hi", "hey"]:
+        print("Bot: Hi there!")
+
+    elif user_input == "how are you":
+        print("Bot: I'm doing great!")
+
+    elif user_input == "help":
+        print("Bot: Tell me how I can help you.")
+
+    else:
+        print("Bot: Sorry, I don't understand.")
